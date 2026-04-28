@@ -1,0 +1,2 @@
+id,name,server,database,uid,pwd,trust_server_certificate
+1,Primary SQL,192.168.1.131,master,sa,Pass@word1,yes
